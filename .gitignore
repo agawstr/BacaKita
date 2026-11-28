@@ -1,0 +1,21 @@
+# Android / Gradle
+*.iml
+.gradle/
+.idea/
+local.properties
+build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+
+# Python / Backend
+backend/.venv/
+backend/.env
+backend/__pycache__/
+backend/tests/__pycache__/
+backend/.pytest_cache/
+*.pyc
+.env
