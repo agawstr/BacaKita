@@ -150,7 +150,7 @@ async def call_gemini(prefs: Preferences) -> dict:
     key = os.getenv("GEMINI_API_KEY")
     if not key:
         raise ApiError(503, "ai_not_configured", "Layanan AI belum dikonfigurasi di server.")
-    model = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
+    model = os.getenv("GEMINI_MODEL", "gemini-3.5-flash")
     timeout = float(os.getenv("GEMINI_TIMEOUT_SECONDS", "20"))
     url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
     body = {
