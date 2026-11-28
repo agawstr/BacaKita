@@ -21,7 +21,7 @@ cd backend
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 export GEMINI_API_KEY=...            # dari Google AI Studio (jangan di-commit)
-export GEMINI_MODEL=gemini-2.5-flash # sesuaikan dengan model free tier yang tersedia
+export GEMINI_MODEL=gemini-3.5-flash # sesuaikan dengan model free tier yang tersedia
 uvicorn main:app --reload --port 8000
 pytest                               # 11 tes backend (Gemini di-mock)
 ```
@@ -43,7 +43,7 @@ Unit test Android: `./gradlew test` (preferensi, parser rekomendasi, pemrosesan 
 | Rentang | Font 14–40 sp, jarak baris 1.0–2.5×, jarak huruf 0–3 sp (konstanta `ReaderLimits`, sama di backend) |
 | Batas file | 10 MB, teks hasil impor 300.000 karakter, teks manual 100.000 karakter, OCR maks. 40 halaman PDF |
 | Tema | Terang, Gelap, Kontras Tinggi, Sepia |
-| Model Gemini | dari env `GEMINI_MODEL` (default `gemini-2.5-flash`) — verifikasi ketersediaan & kuota free tier saat deploy |
+| Model Gemini | dari env `GEMINI_MODEL` (default `gemini-3.5-flash`) — verifikasi ketersediaan & kuota free tier saat deploy |
 | Room | dipakai untuk akun lokal dan riwayat dokumen (maks. 30 dokumen terbaru per akun) |
 
 ## Fitur tambahan (revisi 2)
